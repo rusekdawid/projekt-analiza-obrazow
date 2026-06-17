@@ -1,0 +1,20 @@
+# Dane treningowe - za duze dla GitHuba (210 MB > limit 100 MB).
+# Zbior CCPD nalezy pobrac osobno (patrz README).
+*.zip
+analiza_obrazów/ccpd_3000_sample.zip
+
+# Starsze / robocze wersje notatnika
+Analiza_obrazow_projekt_FINAL.ipynb
+Analiza_obrazów_projekt_v2.ipynb
+
+# Pliki tymczasowe i robocze
+_spr_tmp.html
+podzial.txt
+
+# Tymczasowe pliki-blokady MS Office
+~$*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
